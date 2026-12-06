@@ -1,0 +1,14 @@
+{
+    "games_played": 15,
+    "wins": 9,
+    "losses": 6,
+    "win_percentage": 60.0,
+    "guess_distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 3,
+        "4": 3,
+        "5": 2,
+        "6": 1
+    }
+}
